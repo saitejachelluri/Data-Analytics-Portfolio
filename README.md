@@ -7,6 +7,11 @@ Professional Data Analytics Portfolio showcasing end-to-end projects in Data Wra
 Transforming raw data into actionable business insights through Data Analytics, Visualization, Dashboarding, Storytelling, and Statistical Validation.
 
 ---
+## 🌐 Live Portfolio Website
+
+👉 Click here to view my professional internship portfolio:
+
+https://apex-insights-journey.lovable.app
 
 ## 📊 About Me
 
